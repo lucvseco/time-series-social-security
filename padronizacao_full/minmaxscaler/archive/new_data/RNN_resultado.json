@@ -1,0 +1,37 @@
+{
+  "rede": "RNN",
+  "janela": 5,
+  "padronizacao": "MinMaxScaler_-1_1",
+  "n_trials": 80,
+  "melhor_trial": 11,
+  "hiperparametros": {
+    "n_camadas_rnn": 2,
+    "units_1": 64,
+    "dropout": 0.1,
+    "batch_norm": false,
+    "learning_rate": 0.0005316808224675187,
+    "batch_size": 16,
+    "dense_units": 16,
+    "dense_activation": "tanh",
+    "clipnorm": 1.0,
+    "regularizer": "none",
+    "reg_value": 5.231043013994914e-05,
+    "patience_es": 24
+  },
+  "metricas_treino": {
+    "RMSE_R$": 6051.413779222867,
+    "MAE_R$": 4912.348712531888,
+    "MAPE_%": 24.285303707031584,
+    "R2": 0.8362932877578233,
+    "Vies_%": 19.39061379041221,
+    "Estabilidade_%": 24.103598993075448
+  },
+  "metricas_teste": {
+    "RMSE_R$": 15485.215546210206,
+    "MAE_R$": 12162.094656249998,
+    "MAPE_%": 17.442528645030002,
+    "R2": -0.1677821596348963,
+    "Vies_%": 5.515731707014021,
+    "Estabilidade_%": 12.960702234236939
+  }
+}

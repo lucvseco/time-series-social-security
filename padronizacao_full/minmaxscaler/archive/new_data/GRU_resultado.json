@@ -1,0 +1,34 @@
+{
+  "rede": "GRU",
+  "janela": 14,
+  "padronizacao": "MinMaxScaler_0_1",
+  "n_trials": 80,
+  "melhor_trial": 36,
+  "hiperparametros": {
+    "n_camadas_gru": 1,
+    "units_1": 16,
+    "dropout": 0.2,
+    "batch_norm": false,
+    "learning_rate": 0.00024906361958349047,
+    "batch_size": 8,
+    "dense_units": 56,
+    "dense_activation": "tanh",
+    "patience_es": 23
+  },
+  "metricas_treino": {
+    "RMSE_R$": 4857.805406808066,
+    "MAE_R$": 3432.1589203042327,
+    "MAPE_%": 11.545204504385142,
+    "R2": 0.8911513531451148,
+    "Vies_%": 2.408609223859071,
+    "Estabilidade_%": 8.543060479436887
+  },
+  "metricas_teste": {
+    "RMSE_R$": 12057.926371802461,
+    "MAE_R$": 8429.297916666668,
+    "MAPE_%": 11.190749729092614,
+    "R2": 0.27949565050170777,
+    "Vies_%": -1.1566729488484904,
+    "Estabilidade_%": 9.228048949443023
+  }
+}

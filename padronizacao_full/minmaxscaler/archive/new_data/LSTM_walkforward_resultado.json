@@ -1,0 +1,23 @@
+{
+  "rede": "LSTM",
+  "janela": 13,
+  "metodo": "Walk-Forward",
+  "treino_inicial": "70%",
+  "refit_interval": 6,
+  "regularizacao": {
+    "dropout": 0.35,
+    "recurrent_dropout": 0.2,
+    "l2_weight_decay": 0.0001,
+    "clipnorm": 1.0,
+    "loss": "huber"
+  },
+  "metricas": {
+    "RMSE_R$": 14051.299699656636,
+    "MAE_R$": 8903.291962664181,
+    "MAPE_%": 11.936143435111852,
+    "R2": 0.035202232295260316,
+    "Vies_%": -9.23171017993713,
+    "Estabilidade_%": 11.779042404911646
+  },
+  "n_previsoes": 76
+}

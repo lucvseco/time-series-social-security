@@ -1,0 +1,35 @@
+{
+  "rede": "LSTM",
+  "janela": 13,
+  "padronizacao": "RobustScaler",
+  "n_trials": 80,
+  "melhor_trial": 13,
+  "hiperparametros": {
+    "n_camadas_lstm": 1,
+    "units_1": 64,
+    "dropout": 0.15000000000000002,
+    "recurrent_dropout": 0.0,
+    "batch_norm": false,
+    "learning_rate": 0.0014610052180654756,
+    "batch_size": 8,
+    "dense_units": 24,
+    "dense_activation": "selu",
+    "patience_es": 19
+  },
+  "metricas_treino": {
+    "RMSE_R$": 4589.215555434589,
+    "MAE_R$": 3278.9730797697366,
+    "MAPE_%": 10.794425997290181,
+    "R2": 0.9033041537277214,
+    "Vies_%": 1.972076484938196,
+    "Estabilidade_%": 7.149937179144834
+  },
+  "metricas_teste": {
+    "RMSE_R$": 12735.44232459808,
+    "MAE_R$": 8199.469889322916,
+    "MAPE_%": 10.57893361059638,
+    "R2": 0.1962529011128521,
+    "Vies_%": -3.4781139692903187,
+    "Estabilidade_%": 9.961598624529982
+  }
+}

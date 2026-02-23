@@ -1,0 +1,22 @@
+{
+  "rede": "GRU",
+  "janela": 14,
+  "metodo": "Walk-Forward",
+  "treino_inicial": "70%",
+  "refit_interval": 6,
+  "regularizacao": {
+    "dropout": 0.35,
+    "l2_weight_decay": 0.0001,
+    "clipnorm": 1.0,
+    "loss": "huber"
+  },
+  "metricas": {
+    "RMSE_R$": 12031.919176934494,
+    "MAE_R$": 7460.8642103563,
+    "MAPE_%": 10.221204737030162,
+    "R2": 0.29258688361092633,
+    "Vies_%": -5.556778522920578,
+    "Estabilidade_%": 10.50956664373066
+  },
+  "n_previsoes": 76
+}

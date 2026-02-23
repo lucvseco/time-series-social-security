@@ -1,0 +1,48 @@
+{
+  "v5_sazonal": {
+    "metricas": {
+      "RMSE_R$": 11016.535384415487,
+      "MAE_R$": 6958.346205731684,
+      "MAPE_%": 10.156570877088408,
+      "R2": 0.4069471961394676,
+      "Vies_%": 1.7282215809724044,
+      "Estab_%": 11.352910829507604,
+      "P90_cob_%": 53.333333333333336,
+      "Pico_MAPE_%": 19.310586643151908
+    },
+    "max_pred": 99482.7176436783
+  },
+  "v4_baseline": {
+    "metricas": {
+      "RMSE_R$": 9599.675045547028,
+      "MAE_R$": 6334.955497360127,
+      "MAPE_%": 9.194840960935375,
+      "R2": 0.5496850550825021,
+      "Vies_%": 1.2059973894211202,
+      "Estab_%": 8.877506372107678,
+      "P90_cob_%": 53.333333333333336,
+      "Pico_MAPE_%": 18.656221272282846
+    },
+    "max_pred": 100858.70974525399
+  },
+  "config": {
+    "janela": 14,
+    "n_features": 8,
+    "features": [
+      "log_retorno",
+      "sin_anual",
+      "cos_anual",
+      "sin_semestral",
+      "cos_semestral",
+      "dummy_dezembro",
+      "dummy_mai_jun",
+      "dummy_janeiro"
+    ],
+    "refit_interval": 6,
+    "dropout": 0.3,
+    "units": [
+      48,
+      24
+    ]
+  }
+}

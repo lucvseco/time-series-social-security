@@ -1,0 +1,39 @@
+{
+  "metodo": "Ensemble LSTM+GRU Walk-Forward",
+  "janela_lstm": 13,
+  "janela_gru": 14,
+  "refit_interval": 6,
+  "regularizacao": {
+    "dropout": 0.35,
+    "recurrent_dropout_lstm": 0.2,
+    "l2_weight_decay": 0.0001,
+    "loss": "huber"
+  },
+  "metricas_lstm": {
+    "RMSE_R$": 11321.86327447508,
+    "MAE_R$": 7528.226531703692,
+    "MAPE_%": 10.681991746695497,
+    "R2": 0.3736182324710712,
+    "Vies_%": -3.169965166033415,
+    "Estabilidade_%": 9.113024347263744
+  },
+  "metricas_gru": {
+    "RMSE_R$": 11401.741385277017,
+    "MAE_R$": 8103.42800544516,
+    "MAPE_%": 11.661257184635417,
+    "R2": 0.36474854523788647,
+    "Vies_%": -1.832476176351945,
+    "Estabilidade_%": 8.667774066450983
+  },
+  "metricas_ensemble": {
+    "RMSE_R$": 11265.34112790558,
+    "MAE_R$": 7650.105835433351,
+    "MAPE_%": 10.906913292524711,
+    "R2": 0.3798567934579209,
+    "Vies_%": -2.571159961458883,
+    "Estabilidade_%": 8.912849974370065
+  },
+  "peso_medio_lstm": 0.5230688739264837,
+  "peso_medio_gru": 0.47693112607351634,
+  "n_previsoes": 76
+}

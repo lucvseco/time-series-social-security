@@ -1,0 +1,18 @@
+{
+  "modelo": "GBRT + Sazonal Lag-12 + Features (v7)",
+  "r2_validacao": 0.6656,
+  "horizonte_meses": 360,
+  "n_bootstrap": 200,
+  "valor_atual": 72622.9,
+  "projecao_30anos_central": 1492430.8441893356,
+  "cagr_pct": 10.601416118732331,
+  "multiplicador": 20.55041652411754,
+  "bandas_30anos": {
+    "p10": 580506.9538970343,
+    "p25": 951798.6951841943,
+    "p50": 1486876.1307031245,
+    "p75": 2005688.3025489245,
+    "p90": 2539683.2894137236
+  },
+  "disclaimer": "Projecao especulativa. Incerteza cresce exponencialmente. Choques estruturais (reformas, crises) nao sao modelados."
+}
